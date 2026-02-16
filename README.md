@@ -11,3 +11,8 @@ You can click the Preview link to take a look at your changes.
 
 from IPython.core.display import display, HTML 
 display(HTML("<style>.container { width:100% !important; }</style>"))
+
+ # -*- coding: utf-8 -*-
+%load_ext autoreload 
+%autoreload 2
+from IPython.core.display import display, HTML display(HTML("<style>.container { width:100% !imp
